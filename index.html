@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consulta el cercador de cursos de català per a joves de 12 a 18 anys.">
+  <title>Cercador de cursos de català</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: #17212b;
+      background: #f3f6f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem clamp(1rem, 4vw, 2rem);
+      color: #fff;
+      background: #0073cf;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.15rem, 3vw, 1.5rem);
+    }
+
+    header a {
+      color: #fff;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    main {
+      flex: 1;
+      min-height: 0;
+      padding: 0.75rem;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: calc(100vh - 5rem);
+      min-height: 32rem;
+      border: 1px solid #d5dee7;
+      border-radius: 0.5rem;
+      background: #fff;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
+      iframe {
+        height: calc(100vh - 7rem);
+        min-height: 28rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cercador de cursos de català</h1>
+    <a href="./cerc.curs.cat.index.html" target="_blank" rel="noopener">Obre el cercador en una pestanya</a>
+  </header>
+  <main>
+    <iframe
+      src="./cerc.curs.cat.index.html"
+      title="Cercador de cursos de català per a joves"
+      loading="eager"
+    ></iframe>
+  </main>
+</body>
+</html>
